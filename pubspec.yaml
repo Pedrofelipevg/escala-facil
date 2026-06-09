@@ -1,0 +1,37 @@
+name: escalafacil
+description: "EscalaFácil - Sistema de escala de trabalho para pequenos negócios brasileiros"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.12.1
+  firebase_auth: ^5.5.1
+  cloud_firestore: ^5.6.8
+
+  # RevenueCat
+  purchases_flutter: ^10.2.2
+
+  # UI & Design
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  shimmer: ^3.0.0
+
+  # Utilidades
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  table_calendar: ^3.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
